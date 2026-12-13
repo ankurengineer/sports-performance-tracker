@@ -1,0 +1,22 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database and personal data
+server/data/
+*.db
+*.db-wal
+*.db-shm
+
+# Build output
+client/dist/
+dist/
+
+# System files
+.DS_Store

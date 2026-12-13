@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #0f1420;
+  --color-panel: #161d29;
+  --color-raised: #1e2736;
+  --color-line: #2a3547;
+  --color-chalk: #eef2f8;
+  --color-muted: #9aa7bc;
+  --color-track: #ff6b4a;
+  --color-good: #3ecf8e;
+  --color-warn: #f5b83d;
+  --color-bad: #ff6370;
+  --font-sans: 'Barlow', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Barlow Semi Condensed', 'Barlow', sans-serif;
+}
+
+html { color-scheme: dark; }
+body { @apply bg-ink text-chalk font-sans antialiased; }
+h1, h2, h3 { @apply font-display font-semibold; }
+table { font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 2px solid var(--color-track); outline-offset: 2px; }
+
+@layer components {
+  .card { @apply bg-panel border border-line rounded-2xl p-5 min-w-0; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition-colors cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-primary { @apply bg-track text-ink hover:bg-[#ff866b]; }
+  .btn-ghost { @apply border border-line text-chalk hover:bg-raised; }
+  .btn-danger { @apply border border-bad/50 text-bad hover:bg-bad/10; }
+  .input { @apply w-full min-w-0 rounded-lg border border-line bg-ink px-3 py-2 text-sm text-chalk placeholder:text-muted/60 focus:border-track; }
+}
+
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+.animate-rise { animation: rise 0.25s ease-out; }
+@keyframes lap { from { stroke-dashoffset: 100; } }
+.lap { animation: lap 1s ease-out; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
