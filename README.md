@@ -4,6 +4,20 @@ A full-stack web application designed to help athletes record workouts, monitor 
 
 **Live Demo:** https://sports-performance-tracker-76iw.onrender.com
 
+## Application Screenshots
+
+### Dashboard
+![Dashboard](Screenshot/dashboard.png)
+
+### Workout Tracking
+![Workout Tracking](Screenshot/workouts.png)
+
+### Performance Analytics
+![Performance Analytics](Screenshot/analytics.png)
+
+### Training Goals
+![Training Goals](Screenshot/goals.png)
+
 ## Features
 
 - **Workout Tracking:** Record workout details such as distance, duration, workout type, and pace.
