@@ -8,5 +8,9 @@
     "seed": "node --disable-warning=ExperimentalWarning src/seed.js",
     "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\""
   },
-  "dependencies": { "express": "^5.1.0", "helmet": "^8.0.0" }
+  "dependencies": {
+    "express": "^5.1.0",
+    "helmet": "^8.0.0",
+    "pg": "^8.23.1"
+  }
 }
