@@ -18,6 +18,7 @@ A full-stack web application designed to help athletes record workouts, monitor 
 ### Training Goals
 ![Training Goals](Screenshot/goals.png)
 
+
 ## Features
 
 - **Workout Tracking:** Record workout details such as distance, duration, workout type, and pace.
